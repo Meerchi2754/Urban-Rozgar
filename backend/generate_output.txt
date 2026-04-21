@@ -1,6 +1,0 @@
-﻿
-Γ£ö Generated Prisma Client (v7.4.0) to .\node_modules\@prisma\client in 259ms
-
-Start by importing your Prisma Client (See: https://pris.ly/d/importing-client)
-
-
