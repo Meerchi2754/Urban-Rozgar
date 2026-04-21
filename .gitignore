@@ -1,1 +1,17 @@
 *.md
+/backend/.env
+/backend/generate_output.txt
+/backend/test-api.bat
+/backend/test-api.sh
+/backend/test-endpoint-structure.js
+/backend/test-question-management.js
+/backend/test-subadmin-addcategory.js
+/backend/tsc_output.txt
+/backend/verify-question.ts
+
+
+/frontend/.env
+/frontend/theme-migrator.js
+/frontend/theme-migrator2.js
+
+.gitignore
